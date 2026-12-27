@@ -16,19 +16,24 @@ I enjoy learning new technologies and building practical projects to turn ideas 
 - 📜 Google Data Analytics Certificate holder
 - 🌱 Focused on continuous learning and practical projects
 
-## 🛠️ Skills & Interests
 
-**Data Analytics**
-- Microsoft Excel
-- Data Cleaning
+## 🛠️ Skills & Technologies
 
-**AI & Automation**
-- AI Agents Development
-- Agentic AI
+### Data Analytics
 
-**Web Development**
-- AI-assisted Development
-- Vibe Coding
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-475569?style=flat-square)
+
+### AI & Agentic AI
+
+![AI Agents](https://img.shields.io/badge/AI_Agents-6D5BD0?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-6D5BD0?style=flat-square)
+
+### AI-Assisted Web Development
+
+![Vibe Coding](https://img.shields.io/badge/Vibe_Coding-0F766E?style=flat-square)
+![Website Development](https://img.shields.io/badge/Website_Development-0F766E?style=flat-square)
+
 
 ## 🎯 Current Focus
 
